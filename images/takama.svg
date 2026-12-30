@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="102 102 1066 820" role="img" aria-label="TAKAMA">
+<defs>
+<radialGradient id="sky" cx=".3" cy=".1" r="1"><stop stop-color="#1c2a44"/><stop offset=".6" stop-color="#0b1222"/><stop offset="1" stop-color="#05080f"/></radialGradient>
+<linearGradient id="ring" x2=".7" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#b8dcfc"/></linearGradient>
+</defs>
+<rect x="104" y="104" width="816" height="816" rx="184" fill="url(#sky)" stroke="#2a3a58" stroke-width="4"/>
+<g transform="translate(512 522) scale(.88) translate(-512 -512)">
+<path d="M783.9 385.2A300 300 0 1 1 589.6 222.2" fill="none" stroke="url(#ring)" stroke-width="62" stroke-linecap="round"/>
+<circle cx="762.7" cy="213.2" r="66" fill="#ffcc82"/>
+</g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="32 32 1248 960" role="img" aria-label="Kibun">
+<rect x="32" y="32" width="960" height="960" rx="218" fill="#ff3295"/>
+<rect x="225" y="210" width="410" height="510" rx="128" fill="#111"/>
+<rect x="389" y="306" width="410" height="510" rx="128" fill="#fff5f9"/>
+<path d="M389 434Q389 306 517 306H635V592Q635 720 507 720H389Z" fill="#111"/>
+</svg>

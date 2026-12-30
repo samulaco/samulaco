@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 166.4 128" role="img" aria-label="Koma">
+<rect width="128" height="128" rx="29" fill="#e6e8e7"/>
+<g transform="translate(14 14) scale(.78)" fill="#17191b">
+<path d="M32 28H70L63 42H36C34.9 42 34 42.9 34 44V84C34 85.1 34.9 86 36 86H42L35 100H32C25.4 100 20 94.6 20 88V40C20 33.4 25.4 28 32 28Z"/>
+<path d="M84 28H96C102.6 28 108 33.4 108 40V88C108 94.6 102.6 100 96 100H49L56 86H92C93.1 86 94 85.1 94 84V44C94 42.9 93.1 42 92 42H77L84 28Z"/>
+</g>
+</svg>
