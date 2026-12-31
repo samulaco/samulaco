@@ -6,7 +6,7 @@ Multidisciplinary designer focused on the human experience across scales, from p
 
 <img align="left" src="images/takama.svg" height="44" alt="">
 
-**TAKAMA**<br>
+**[TAKAMA](https://github.com/samulaco/takama)**<br>
 Creative studio for human x AI collaboration.
 
 <img align="left" src="images/koma.svg" height="44" alt="">
